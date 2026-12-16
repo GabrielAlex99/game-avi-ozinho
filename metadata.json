@@ -1,0 +1,8 @@
+{
+  "name": "Aero Vórtice",
+  "description": "Jogo de ação aérea arcade 2D procedural de visão superior com dificuldades progressivas, hangar de naves, upgrades, poderes especiais e chefes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
